@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="1" passed="1" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-04-08T20:15:30 IST" name="Default suite" finished-at="2026-04-08T20:15:53 IST" duration-ms="22591">
+    <groups>
+    </groups>
+    <test started-at="2026-04-08T20:15:30 IST" name="Default test" finished-at="2026-04-08T20:15:53 IST" duration-ms="22591">
+      <class name="Com.DemoWebshop.TestScripts.TC_002_Verify_user_is_able_to_delete_Address">
+        <test-method is-config="true" signature="bs()[pri:0, instance:Com.DemoWebshop.TestScripts.TC_002_Verify_user_is_able_to_delete_Address@7c1e2a9e]" started-at="2026-04-08T20:15:30 IST" name="bs" finished-at="2026-04-08T20:15:30 IST" duration-ms="18" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- bs -->
+        <test-method is-config="true" signature="bt()[pri:0, instance:Com.DemoWebshop.TestScripts.TC_002_Verify_user_is_able_to_delete_Address@7c1e2a9e]" started-at="2026-04-08T20:15:30 IST" name="bt" finished-at="2026-04-08T20:15:31 IST" duration-ms="415" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- bt -->
+        <test-method is-config="true" signature="bc()[pri:0, instance:Com.DemoWebshop.TestScripts.TC_002_Verify_user_is_able_to_delete_Address@7c1e2a9e]" started-at="2026-04-08T20:15:31 IST" name="bc" finished-at="2026-04-08T20:15:37 IST" duration-ms="6219" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- bc -->
+        <test-method is-config="true" signature="bm()[pri:0, instance:Com.DemoWebshop.TestScripts.TC_002_Verify_user_is_able_to_delete_Address@7c1e2a9e]" started-at="2026-04-08T20:15:37 IST" name="bm" finished-at="2026-04-08T20:15:40 IST" duration-ms="3412" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- bm -->
+        <test-method signature="deleteAddress()[pri:0, instance:Com.DemoWebshop.TestScripts.TC_002_Verify_user_is_able_to_delete_Address@7c1e2a9e]" started-at="2026-04-08T20:15:40 IST" name="deleteAddress" finished-at="2026-04-08T20:15:49 IST" duration-ms="8372" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- deleteAddress -->
+        <test-method is-config="true" signature="am()[pri:0, instance:Com.DemoWebshop.TestScripts.TC_002_Verify_user_is_able_to_delete_Address@7c1e2a9e]" started-at="2026-04-08T20:15:49 IST" name="am" finished-at="2026-04-08T20:15:49 IST" duration-ms="1" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- am -->
+        <test-method is-config="true" signature="ac()[pri:0, instance:Com.DemoWebshop.TestScripts.TC_002_Verify_user_is_able_to_delete_Address@7c1e2a9e]" started-at="2026-04-08T20:15:49 IST" name="ac" finished-at="2026-04-08T20:15:53 IST" duration-ms="4090" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- ac -->
+        <test-method is-config="true" signature="at()[pri:0, instance:Com.DemoWebshop.TestScripts.TC_002_Verify_user_is_able_to_delete_Address@7c1e2a9e]" started-at="2026-04-08T20:15:53 IST" name="at" finished-at="2026-04-08T20:15:53 IST" duration-ms="1" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- at -->
+        <test-method is-config="true" signature="as()[pri:0, instance:Com.DemoWebshop.TestScripts.TC_002_Verify_user_is_able_to_delete_Address@7c1e2a9e]" started-at="2026-04-08T20:15:53 IST" name="as" finished-at="2026-04-08T20:15:53 IST" duration-ms="1" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- as -->
+      </class> <!-- Com.DemoWebshop.TestScripts.TC_002_Verify_user_is_able_to_delete_Address -->
+    </test> <!-- Default test -->
+  </suite> <!-- Default suite -->
+</testng-results>
