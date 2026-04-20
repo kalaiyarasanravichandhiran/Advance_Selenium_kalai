@@ -17,7 +17,7 @@ public class TC_001_Verify_user_is_able_to_add_address_or_not_Test extends BaseT
 		Address_page addresspage = new Address_page(driver);
 		webDriverUtility.JavaScriptScrollToElement(driver, addresspage.getAddNewBtn());
 		addresspage.getAddNewBtn().click();
-
+System.out.println("ADD ADDRESS");
 		Add_New_Address addNewAddress = new Add_New_Address(driver);
 		addNewAddress.getFirstnametextfield().sendKeys(fileutility.readDataFromExcelFile("sheet1", 1, 0));
 		addNewAddress.getLastnametextfield().sendKeys(fileutility.readDataFromExcelFile("sheet1", 1, 1));

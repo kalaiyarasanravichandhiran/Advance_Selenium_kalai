@@ -12,6 +12,7 @@ import Com.DemoWebShop_POM.Address_page;
 public class TC_002_Verify_user_is_able_to_delete_Address_Test extends BaseTest {
 	@Test
 	public void deleteAddress() throws InterruptedException, IOException {
+		System.out.println("Delete Address");
 		Thread.sleep(2000);
 		webDriverUtility.JavaScriptScrollToElement(driver, homepage.getAddressesbtn());
 		homepage.getAddressesbtn().click();
