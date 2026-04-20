@@ -60,10 +60,10 @@ public WebDriverUtility webDriverUtility=new WebDriverUtility();
 
 		
 		
-		String browser = fileutility.readDataFromPropertyFile("browserName");// Take the browser from property file
-		String url = fileutility.readDataFromPropertyFile("baseUrl"); // take the URL from property file
-//String browser = System.getProperty("browserName");
-//String url = System.getProperty("baseUrl");
+		//String browser = fileutility.readDataFromPropertyFile("browserName");// Take the browser from property file
+		//String url = fileutility.readDataFromPropertyFile("baseUrl"); // take the URL from property file
+String browser = System.getProperty("browserName");
+String url = System.getProperty("baseUrl");
 
 		if (browser.equalsIgnoreCase("chrome")) {
 			driver = new ChromeDriver();
